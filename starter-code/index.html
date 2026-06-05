@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Password generator app</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="password-generator">
+
+    <h1 class="page-title">Password Generator</h1>
+
+    <section class="password-display">
+      <input type="text" id="generated-password" value="PTx1f5DaFX" readonly aria-label="Generated password">
+      <span class="copy-text">COPIED</span>
+      <button type="button" class="copy-btn" aria-label="Copy password">
+        <img src="./assets/images/icon-copy.svg" alt="">
+        <!-- <img src="./assets/images/icon-check.svg"> -->
+      </button>
+    </section>
+
+    <section class="generator-card">
+
+      <div class="length-header">
+        <label for="length">
+          Character Length
+        </label>
+
+        <span class="length-value">
+          10
+        </span>
+      </div>
+
+      <input type="range" id="length" min="0" max="20" value="10">
+
+      <fieldset class="options">
+        <legend class="sr-only">
+          Password Options
+        </legend>
+
+        <label class="checkbox">
+          <input type="checkbox" id="upercase">
+
+          <span class="checkmark"></span>
+          Include Uppercase Letters
+        </label>
+
+        <label class="checkbox">
+          <input type="checkbox" id="lowercase">
+
+          <span class="checkmark"></span>
+          Include Lowercase Letters
+        </label>
+
+        <label class="checkbox">
+          <input type="checkbox" id="numbers">
+
+          <span class="checkmark"></span>
+          Include Numbers
+        </label>
+
+        <label class="checkbox">
+          <input type="checkbox" id="symbols">
+
+          <span class="checkmark"></span>
+          Include Symbols
+        </label>
+
+      </fieldset>
+
+      <div class="strength">
+        <span class="strength-label">
+          STRENGTH
+        </span>
+
+        <div class="strength-result">
+          <span class="level-text"></span>
+
+          <div class="bars">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="generate-btn">
+        GENERATE <span><img src="./assets/images/icon-arrow-right.svg" alt="" /></span>
+      </button>
+
+    </section>
+
+  </main>
+  <script src="main.js"></script>
+</body>
+
+</html>
